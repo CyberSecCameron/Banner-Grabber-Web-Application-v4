@@ -1,0 +1,30 @@
+{
+    "url": "https://example.com",
+    "status_code": 200,
+    "http_version": 11,
+    "headers": {
+        "Date": "Sat, 27 Dec 2025 19:15:09 GMT",
+        "Content-Type": "text/html",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Content-Encoding": "gzip",
+        "last-modified": "Sat, 20 Dec 2025 05:43:40 GMT",
+        "allow": "GET, HEAD",
+        "Age": "22",
+        "cf-cache-status": "HIT",
+        "Vary": "Accept-Encoding",
+        "Server": "cloudflare",
+        "CF-RAY": "9b4b251ffb1614e7-LHR"
+    },
+    "security_headers": {
+        "HSTS": "Not Present",
+        "CSP": "Not Present",
+        "X-Frame-Options": "Not Present",
+        "X-XSS-Protection": "Not Present",
+        "X-Content-Type-Options": "Not Present",
+        "Referrer-Policy": "Not Present",
+        "Feature-Policy": "Not Present",
+        "Permissions-Policy": "Not Present"
+    },
+    "timestamp": "2025-12-27 19:15:09"
+}
